@@ -1,0 +1,352 @@
+[
+  {
+    "label": "内部调试构建",
+    "command": "npm run build",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "\n> exam-proof-desk-frontend@1.0.0 build\n> vue-tsc --noEmit && vite build\n\nvite v5.4.21 building for production...\ntransforming...\n✓ 63 modules transformed.\nrendering chunks...\ncomputing gzip size...\ndist/index.html                                   0.53 kB │ gzip:  0.37 kB\ndist/desk.html                                    0.55 kB │ gzip:  0.43 kB\ndist/assets/app-D1h7jfxS.css                      9.41 kB │ gzip:  2.72 kB\ndist/assets/modulepreload-polyfill-B5Qt9EMX.js    0.71 kB │ gzip:  0.40 kB │ map:   0.12 kB\ndist/assets/desk-DDY6u7uB.js                      0.72 kB │ gzip:  0.46 kB │ map:   1.93 kB\ndist/assets/app-CX5VmhxY.js                     144.93 kB │ gzip: 52.78 kB │ map: 906.27 kB\n✓ built in 1.15s\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:24.122Z"
+  },
+  {
+    "label": "签发印次 A",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/publish-proof.mjs YUNSHAN-MATH-2026-A /workspace/acceptance/scenario/machine-sign/releases",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\"edition\":\"YUNSHAN-MATH-2026-A\",\"publicFiles\":6,\"privateMaps\":3,\"publicDirectory\":\"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/public\"}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:24.230Z"
+  },
+  {
+    "label": "签发最新印次 B",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/publish-proof.mjs YUNSHAN-MATH-2026-B /workspace/acceptance/scenario/machine-sign/releases",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\"edition\":\"YUNSHAN-MATH-2026-B\",\"publicFiles\":6,\"privateMaps\":3,\"publicDirectory\":\"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-B/public\"}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:24.348Z"
+  },
+  {
+    "label": "签发机窗口验包 A",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/verify-proof.mjs /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A --edition YUNSHAN-MATH-2026-A --json --record /workspace/acceptance/scenario/evidence/01-verify-sign-window.json",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"verify-proof\",\n  \"schema\": \"proof-verify-report/1\",\n  \"checkedAt\": \"2026-12-12T05:39:24.428Z\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"expectedEdition\": \"YUNSHAN-MATH-2026-A\",\n  \"package\": {\n    \"argument\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A\",\n    \"mode\": \"release\",\n    \"root\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A\",\n    \"publicRoot\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/public\",\n    \"privateDir\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private\"\n  },\n  \"receipt\": {\n    \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\",\n    \"sha256\": \"621c5b51cfc90ce750e7ad96d323e17a6d219c9366ff5362e540b6bcec096172\",\n    \"edition\": \"YUNSHAN-MATH-2026-A\",\n    \"deployedCount\": 6,\n    \"mapCount\": 3\n  },\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"actualPackageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"digestMatches\": true,\n  \"public\": {\n    \"verified\": true,\n    \"fileCount\": 6,\n    \"receiptCount\": 6,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extra\": [],\n    \"hygiene\": {\n      \"clean\": true,\n      \"mapFiles\": [],\n      \"debugReferences\": []\n    }\n  },\n  \"mapping\": {\n    \"integrityOk\": true,\n    \"checked\": true,\n    \"fileCount\": 3,\n    \"hashMatch\": true,\n    \"parseable\": true,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extraMaps\": [],\n    \"parseFailures\": [],\n    \"admission\": {\n      \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/mapping-admission.json\",\n      \"state\": \"pending\",\n      \"status\": null,\n      \"admittedBy\": null,\n      \"admittedAt\": null,\n      \"origin\": null,\n      \"reasons\": [\n        \"未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\"\n      ],\n      \"maps\": [\n        {\n          \"path\": \"assets/app-CX5VmhxY.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/desk-DDY6u7uB.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/modulepreload-polyfill-B5Qt9EMX.js.map\",\n          \"admitted\": false\n        }\n      ]\n    },\n    \"locatable\": false\n  },\n  \"verdict\": \"PUBLIC_VERIFIED_MAPPING_PENDING\",\n  \"publicVerified\": true,\n  \"locationAuthorized\": false,\n  \"messages\": [\n    \"公开包核对通过：全部公开产物与签发回执摘要一致，且无映射文件/私有调试引用\",\n    \"公开包核对通过；私有映射来源准入仍待补证，本结果不授权定位\",\n    \"未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\"\n  ],\n  \"recordId\": \"VR-117a3eff-d583-486d-8a5f-3399e6f86b03\",\n  \"issuedAt\": \"2026-12-12T05:39:24.428Z\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:24.586Z"
+  },
+  {
+    "label": "离线验包机窗口验包",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/verify-proof.mjs /workspace/acceptance/scenario/machine-verify/release-A --edition YUNSHAN-MATH-2026-A --json --record /workspace/acceptance/scenario/evidence/02-verify-offline-window.json",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"verify-proof\",\n  \"schema\": \"proof-verify-report/1\",\n  \"checkedAt\": \"2026-12-12T05:39:24.657Z\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"expectedEdition\": \"YUNSHAN-MATH-2026-A\",\n  \"package\": {\n    \"argument\": \"/workspace/acceptance/scenario/machine-verify/release-A\",\n    \"mode\": \"release\",\n    \"root\": \"/workspace/acceptance/scenario/machine-verify/release-A\",\n    \"publicRoot\": \"/workspace/acceptance/scenario/machine-verify/release-A/public\",\n    \"privateDir\": \"/workspace/acceptance/scenario/machine-verify/release-A/private\"\n  },\n  \"receipt\": {\n    \"path\": \"/workspace/acceptance/scenario/machine-verify/release-A/private/receipt.json\",\n    \"sha256\": \"621c5b51cfc90ce750e7ad96d323e17a6d219c9366ff5362e540b6bcec096172\",\n    \"edition\": \"YUNSHAN-MATH-2026-A\",\n    \"deployedCount\": 6,\n    \"mapCount\": 3\n  },\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"actualPackageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"digestMatches\": true,\n  \"public\": {\n    \"verified\": true,\n    \"fileCount\": 6,\n    \"receiptCount\": 6,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extra\": [],\n    \"hygiene\": {\n      \"clean\": true,\n      \"mapFiles\": [],\n      \"debugReferences\": []\n    }\n  },\n  \"mapping\": {\n    \"integrityOk\": true,\n    \"checked\": true,\n    \"fileCount\": 3,\n    \"hashMatch\": true,\n    \"parseable\": true,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extraMaps\": [],\n    \"parseFailures\": [],\n    \"admission\": {\n      \"path\": \"/workspace/acceptance/scenario/machine-verify/release-A/private/mapping-admission.json\",\n      \"state\": \"pending\",\n      \"status\": null,\n      \"admittedBy\": null,\n      \"admittedAt\": null,\n      \"origin\": null,\n      \"reasons\": [\n        \"未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\"\n      ],\n      \"maps\": [\n        {\n          \"path\": \"assets/app-CX5VmhxY.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/desk-DDY6u7uB.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/modulepreload-polyfill-B5Qt9EMX.js.map\",\n          \"admitted\": false\n        }\n      ]\n    },\n    \"locatable\": false\n  },\n  \"verdict\": \"PUBLIC_VERIFIED_MAPPING_PENDING\",\n  \"publicVerified\": true,\n  \"locationAuthorized\": false,\n  \"messages\": [\n    \"公开包核对通过：全部公开产物与签发回执摘要一致，且无映射文件/私有调试引用\",\n    \"公开包核对通过；私有映射来源准入仍待补证，本结果不授权定位\",\n    \"未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\"\n  ],\n  \"recordId\": \"VR-16db3d5a-6f39-49ba-b2a3-1d40481eadf2\",\n  \"issuedAt\": \"2026-12-12T05:39:24.657Z\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:24.722Z"
+  },
+  {
+    "label": "签发机中文验包报告",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/verify-proof.mjs /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "================================================================\n离线验包：公开包核对通过\n印次：YUNSHAN-MATH-2026-A\n包目录：/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/public\n回执：/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\n回执摘要：621c5b51cfc90ce750e7ad96…\n公开包有效摘要：sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\n----------------------------------------------------------------\n公开产物：6/6 个文件；回执摘要一致：是\n公开包无 .map 映射文件：是\n公开脚本无私有调试指向：是\n----------------------------------------------------------------\n同次回执内部映射：3 份；摘要一致：是；可解析：是\n维修侧映射准入：待补证（来源不明 / 准入未完成）\n  · 未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\n允许凭映射定位：否\n----------------------------------------------------------------\n判定：PUBLIC_VERIFIED_MAPPING_PENDING\n  · 公开包核对通过：全部公开产物与签发回执摘要一致，且无映射文件/私有调试引用\n  · 公开包核对通过；私有映射来源准入仍待补证，本结果不授权定位\n  · 未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\n提示：公开包通过只代表公开产物与回执一致、公开卫生合格；\n      私有映射来源未通过维修侧准入前，验包记录不得被用来声称“可凭映射定位”。\n================================================================\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:24.809Z"
+  },
+  {
+    "label": "离线机中文验包报告",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/verify-proof.mjs /workspace/acceptance/scenario/machine-verify/release-A",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "================================================================\n离线验包：公开包核对通过\n印次：YUNSHAN-MATH-2026-A\n包目录：/workspace/acceptance/scenario/machine-verify/release-A/public\n回执：/workspace/acceptance/scenario/machine-verify/release-A/private/receipt.json\n回执摘要：621c5b51cfc90ce750e7ad96…\n公开包有效摘要：sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\n----------------------------------------------------------------\n公开产物：6/6 个文件；回执摘要一致：是\n公开包无 .map 映射文件：是\n公开脚本无私有调试指向：是\n----------------------------------------------------------------\n同次回执内部映射：3 份；摘要一致：是；可解析：是\n维修侧映射准入：待补证（来源不明 / 准入未完成）\n  · 未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\n允许凭映射定位：否\n----------------------------------------------------------------\n判定：PUBLIC_VERIFIED_MAPPING_PENDING\n  · 公开包核对通过：全部公开产物与签发回执摘要一致，且无映射文件/私有调试引用\n  · 公开包核对通过；私有映射来源准入仍待补证，本结果不授权定位\n  · 未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\n提示：公开包通过只代表公开产物与回执一致、公开卫生合格；\n      私有映射来源未通过维修侧准入前，验包记录不得被用来声称“可凭映射定位”。\n================================================================\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:24.898Z"
+  },
+  {
+    "label": "维修准入闸门（映射未准入应退出 3）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/verify-proof.mjs /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A --require-mapping-admission --json",
+    "cwd": "/workspace/frontend",
+    "exitCode": 3,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"verify-proof\",\n  \"schema\": \"proof-verify-report/1\",\n  \"checkedAt\": \"2026-12-12T05:39:24.926Z\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"expectedEdition\": null,\n  \"package\": {\n    \"argument\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A\",\n    \"mode\": \"release\",\n    \"root\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A\",\n    \"publicRoot\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/public\",\n    \"privateDir\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private\"\n  },\n  \"receipt\": {\n    \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\",\n    \"sha256\": \"621c5b51cfc90ce750e7ad96d323e17a6d219c9366ff5362e540b6bcec096172\",\n    \"edition\": \"YUNSHAN-MATH-2026-A\",\n    \"deployedCount\": 6,\n    \"mapCount\": 3\n  },\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"actualPackageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"digestMatches\": true,\n  \"public\": {\n    \"verified\": true,\n    \"fileCount\": 6,\n    \"receiptCount\": 6,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extra\": [],\n    \"hygiene\": {\n      \"clean\": true,\n      \"mapFiles\": [],\n      \"debugReferences\": []\n    }\n  },\n  \"mapping\": {\n    \"integrityOk\": true,\n    \"checked\": true,\n    \"fileCount\": 3,\n    \"hashMatch\": true,\n    \"parseable\": true,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extraMaps\": [],\n    \"parseFailures\": [],\n    \"admission\": {\n      \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/mapping-admission.json\",\n      \"state\": \"pending\",\n      \"status\": null,\n      \"admittedBy\": null,\n      \"admittedAt\": null,\n      \"origin\": null,\n      \"reasons\": [\n        \"未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\"\n      ],\n      \"maps\": [\n        {\n          \"path\": \"assets/app-CX5VmhxY.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/desk-DDY6u7uB.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/modulepreload-polyfill-B5Qt9EMX.js.map\",\n          \"admitted\": false\n        }\n      ]\n    },\n    \"locatable\": false\n  },\n  \"verdict\": \"PUBLIC_VERIFIED_MAPPING_PENDING\",\n  \"publicVerified\": true,\n  \"locationAuthorized\": false,\n  \"messages\": [\n    \"公开包核对通过：全部公开产物与签发回执摘要一致，且无映射文件/私有调试引用\",\n    \"公开包核对通过；私有映射来源准入仍待补证，本结果不授权定位\",\n    \"未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\"\n  ],\n  \"recordId\": \"VR-ee1348b6-0868-4c04-91ef-fcc983f3032c\",\n  \"issuedAt\": \"2026-12-12T05:39:24.926Z\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:24.981Z"
+  },
+  {
+    "label": "指定脚本按 A 回执定位（npm 入口）",
+    "command": "npm run locate-proof -- /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A assets/desk-DDY6u7uB.js 1 595",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "\n> exam-proof-desk-frontend@1.0.0 locate-proof\n> node scripts/locate-proof.mjs /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A assets/desk-DDY6u7uB.js 1 595\n\n{\"edition\":\"YUNSHAN-MATH-2026-A\",\"source\":\"../../desk.js\",\"line\":6,\"column\":1}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.102Z"
+  },
+  {
+    "label": "最新印次 B 回执定位（对照）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/locate-proof.mjs /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-B assets/desk-DDY6u7uB.js 1 595",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\"edition\":\"YUNSHAN-MATH-2026-B\",\"source\":\"../../desk.js\",\"line\":6,\"column\":1}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.131Z"
+  },
+  {
+    "label": "验交接目录同名副本（用 A 回执交叉核对）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/verify-proof.mjs /workspace/acceptance/scenario/shift-handover/inbox/YUNSHAN-MATH-2026-A-same-name-public --receipt /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json --edition YUNSHAN-MATH-2026-A --json --record /workspace/acceptance/scenario/evidence/03-verify-decoy.json",
+    "cwd": "/workspace/frontend",
+    "exitCode": 2,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"verify-proof\",\n  \"schema\": \"proof-verify-report/1\",\n  \"checkedAt\": \"2026-12-12T05:39:25.181Z\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"expectedEdition\": \"YUNSHAN-MATH-2026-A\",\n  \"package\": {\n    \"argument\": \"/workspace/acceptance/scenario/shift-handover/inbox/YUNSHAN-MATH-2026-A-same-name-public\",\n    \"mode\": \"release\",\n    \"root\": \"/workspace/acceptance/scenario/shift-handover/inbox/YUNSHAN-MATH-2026-A-same-name-public\",\n    \"publicRoot\": \"/workspace/acceptance/scenario/shift-handover/inbox/YUNSHAN-MATH-2026-A-same-name-public\",\n    \"privateDir\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private\"\n  },\n  \"receipt\": {\n    \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\",\n    \"sha256\": \"621c5b51cfc90ce750e7ad96d323e17a6d219c9366ff5362e540b6bcec096172\",\n    \"edition\": \"YUNSHAN-MATH-2026-A\",\n    \"deployedCount\": 6,\n    \"mapCount\": 3\n  },\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"actualPackageDigest\": \"sha256:71c30933aef1078a2ce3a62bd6a6a2480f0b2b0d87139b987c0aa1b5a58aceec\",\n  \"digestMatches\": false,\n  \"public\": {\n    \"verified\": false,\n    \"fileCount\": 6,\n    \"receiptCount\": 6,\n    \"missing\": [],\n    \"mismatched\": [\n      {\n        \"path\": \"assets/desk-DDY6u7uB.js\",\n        \"label\": \"public\",\n        \"expectedSha256\": \"bce0f257919f4335674b10094a0b98fff7d0ee91684e3e837082fa251655643f\",\n        \"actualSha256\": \"2a4666bd5c6a59cfd82637292c8b99f446f8f004778b7d0bb72ac858706aef78\",\n        \"expectedBytes\": 731,\n        \"actualBytes\": 793\n      }\n    ],\n    \"extra\": [],\n    \"hygiene\": {\n      \"clean\": true,\n      \"mapFiles\": [],\n      \"debugReferences\": []\n    }\n  },\n  \"mapping\": {\n    \"integrityOk\": true,\n    \"checked\": true,\n    \"fileCount\": 3,\n    \"hashMatch\": true,\n    \"parseable\": true,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extraMaps\": [],\n    \"parseFailures\": [],\n    \"admission\": {\n      \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/mapping-admission.json\",\n      \"state\": \"pending\",\n      \"status\": null,\n      \"admittedBy\": null,\n      \"admittedAt\": null,\n      \"origin\": null,\n      \"reasons\": [\n        \"未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\"\n      ],\n      \"maps\": [\n        {\n          \"path\": \"assets/app-CX5VmhxY.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/desk-DDY6u7uB.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/modulepreload-polyfill-B5Qt9EMX.js.map\",\n          \"admitted\": false\n        }\n      ]\n    },\n    \"locatable\": false\n  },\n  \"verdict\": \"PUBLIC_MISMATCH\",\n  \"publicVerified\": false,\n  \"locationAuthorized\": false,\n  \"messages\": [\n    \"公开产物摘要不符：assets/desk-DDY6u7uB.js（回执 bce0f257919f… / 实际 2a4666bd5c6a…）\"\n  ],\n  \"recordId\": \"VR-925aba2b-eb51-47f3-961c-277d7dfac39c\",\n  \"issuedAt\": \"2026-12-12T05:39:25.181Z\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.241Z"
+  },
+  {
+    "label": "签发办法一验证凭据",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs credential --record /workspace/acceptance/scenario/evidence/02-verify-offline-window.json --out /workspace/acceptance/scenario/track-1-formal-to-printing/slips/verification-credential.json --issued-by 离线验包班·核验员 林",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"ok\": true,\n  \"kind\": \"proof-verification-credential\",\n  \"slipId\": \"VC-3dc6f1a6a7eb\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"out\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/slips/verification-credential.json\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.327Z"
+  },
+  {
+    "label": "印务组签署保管确认（正式移交）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs custody --edition YUNSHAN-MATH-2026-A --digest sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90 --holder printing --signed-by 印务组·领件人 沈砚（虚构） --basis formal-handover --location /workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public --out /workspace/acceptance/scenario/track-1-formal-to-printing/slips/custody-printing.json",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"ok\": true,\n  \"kind\": \"proof-custody-confirmation\",\n  \"slipId\": \"CC-473e7f361c20\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"holder\": \"printing\",\n  \"basis\": \"formal-handover\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"out\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/slips/custody-printing.json\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.357Z"
+  },
+  {
+    "label": "凭印务保管确认核对既有领件",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs receive --slip /workspace/acceptance/scenario/track-1-formal-to-printing/slips/custody-printing.json --package /workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public --ledger /workspace/acceptance/scenario/track-1-formal-to-printing/ledger --receipt /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json --operator 接班人·接办员 苏桥",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"handover-proof\",\n  \"command\": \"receive\",\n  \"at\": \"2026-12-12T05:39:25.389Z\",\n  \"slipKind\": \"proof-custody-confirmation\",\n  \"slipId\": \"CC-473e7f361c20\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"operator\": \"接班人·接办员 苏桥\",\n  \"checks\": {\n    \"sealValid\": true,\n    \"packageDigestMatch\": true,\n    \"presentedPublicRoot\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"receiptPath\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\",\n    \"receiptEditionMatch\": true,\n    \"receiptDigestMatch\": true\n  },\n  \"ledgerPath\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/ledger/ledger.json\",\n  \"accepted\": false,\n  \"exitCode\": 0,\n  \"outcome\": \"ALREADY_RECEIVED\",\n  \"instrumentAccepted\": true,\n  \"receiptState\": \"ALREADY_RECEIVED\",\n  \"receipt\": {\n    \"status\": \"RECEIVED\",\n    \"receiptAction\": \"CONFIRMED_PRIOR_FORMAL_HANDOVER\",\n    \"recordedAt\": \"2026-12-12T05:39:25.388Z\",\n    \"source\": \"custody-confirmation\",\n    \"slipId\": \"CC-473e7f361c20\",\n    \"signedBy\": \"印务组·领件人 沈砚（虚构）\",\n    \"signedAt\": \"2026-12-12T05:39:25.351Z\",\n    \"custodyPath\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n    \"operator\": \"接班人·接办员 苏桥\"\n  },\n  \"retrieveFrom\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n  \"message\": \"保管确认由实际领件方 印务组·领件人 沈砚（虚构） 签署：印务组在换班前已正式领到并保管原包，本次只核对补证，不重办接收。\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.393Z"
+  },
+  {
+    "label": "接班人用验证凭据办理接收（办法一）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs receive --slip /workspace/acceptance/scenario/track-1-formal-to-printing/slips/verification-credential.json --package /workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public --ledger /workspace/acceptance/scenario/track-1-formal-to-printing/ledger --receipt /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json --operator 接班人·苏桥",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"handover-proof\",\n  \"command\": \"receive\",\n  \"at\": \"2026-12-12T05:39:25.425Z\",\n  \"slipKind\": \"proof-verification-credential\",\n  \"slipId\": \"VC-3dc6f1a6a7eb\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"operator\": \"接班人·苏桥\",\n  \"checks\": {\n    \"sealValid\": true,\n    \"packageDigestMatch\": true,\n    \"presentedPublicRoot\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"receiptPath\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\",\n    \"receiptEditionMatch\": true,\n    \"receiptDigestMatch\": true\n  },\n  \"ledgerPath\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/ledger/ledger.json\",\n  \"accepted\": false,\n  \"exitCode\": 0,\n  \"outcome\": \"CREDENTIAL_REJECTED_RECEIPT_ALREADY_RECORDED\",\n  \"instrumentAccepted\": false,\n  \"receiptState\": \"ALREADY_RECEIVED\",\n  \"receipt\": {\n    \"status\": \"RECEIVED\",\n    \"receiptAction\": \"CONFIRMED_PRIOR_FORMAL_HANDOVER\",\n    \"recordedAt\": \"2026-12-12T05:39:25.388Z\",\n    \"source\": \"custody-confirmation\",\n    \"slipId\": \"CC-473e7f361c20\",\n    \"signedBy\": \"印务组·领件人 沈砚（虚构）\",\n    \"signedAt\": \"2026-12-12T05:39:25.351Z\",\n    \"custodyPath\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n    \"operator\": \"接班人·接办员 苏桥\"\n  },\n  \"retrieveFrom\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n  \"message\": \"验证凭据只能证明验包，不能代替保管确认办理接收；台账显示印务此前已凭保管确认领件，不得重复首领。原包向保管方取回核对。\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.429Z"
+  },
+  {
+    "label": "接班人再用保管确认办理（办法一，幂等）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs receive --slip /workspace/acceptance/scenario/track-1-formal-to-printing/slips/custody-printing.json --package /workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public --ledger /workspace/acceptance/scenario/track-1-formal-to-printing/ledger --receipt /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"handover-proof\",\n  \"command\": \"receive\",\n  \"at\": \"2026-12-12T05:39:25.459Z\",\n  \"slipKind\": \"proof-custody-confirmation\",\n  \"slipId\": \"CC-473e7f361c20\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"operator\": null,\n  \"checks\": {\n    \"sealValid\": true,\n    \"packageDigestMatch\": true,\n    \"presentedPublicRoot\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"receiptPath\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\",\n    \"receiptEditionMatch\": true,\n    \"receiptDigestMatch\": true\n  },\n  \"ledgerPath\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/ledger/ledger.json\",\n  \"accepted\": false,\n  \"exitCode\": 0,\n  \"outcome\": \"ALREADY_RECEIVED\",\n  \"instrumentAccepted\": false,\n  \"receiptState\": \"ALREADY_RECEIVED\",\n  \"receipt\": {\n    \"status\": \"RECEIVED\",\n    \"receiptAction\": \"CONFIRMED_PRIOR_FORMAL_HANDOVER\",\n    \"recordedAt\": \"2026-12-12T05:39:25.388Z\",\n    \"source\": \"custody-confirmation\",\n    \"slipId\": \"CC-473e7f361c20\",\n    \"signedBy\": \"印务组·领件人 沈砚（虚构）\",\n    \"signedAt\": \"2026-12-12T05:39:25.351Z\",\n    \"custodyPath\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n    \"operator\": \"接班人·接办员 苏桥\"\n  },\n  \"retrieveFrom\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n  \"message\": \"该印次公开包此前已由印务组实际领件并保管，本次仅核对，不重复办理接收。\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.462Z"
+  },
+  {
+    "label": "保管确认第三次尝试（重复防护）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs receive --slip /workspace/acceptance/scenario/track-1-formal-to-printing/slips/custody-printing.json --package /workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public --ledger /workspace/acceptance/scenario/track-1-formal-to-printing/ledger",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"handover-proof\",\n  \"command\": \"receive\",\n  \"at\": \"2026-12-12T05:39:25.492Z\",\n  \"slipKind\": \"proof-custody-confirmation\",\n  \"slipId\": \"CC-473e7f361c20\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"operator\": null,\n  \"checks\": {\n    \"sealValid\": true,\n    \"packageDigestMatch\": true,\n    \"presentedPublicRoot\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\"\n  },\n  \"ledgerPath\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/ledger/ledger.json\",\n  \"accepted\": false,\n  \"exitCode\": 0,\n  \"outcome\": \"ALREADY_RECEIVED\",\n  \"instrumentAccepted\": false,\n  \"receiptState\": \"ALREADY_RECEIVED\",\n  \"receipt\": {\n    \"status\": \"RECEIVED\",\n    \"receiptAction\": \"CONFIRMED_PRIOR_FORMAL_HANDOVER\",\n    \"recordedAt\": \"2026-12-12T05:39:25.388Z\",\n    \"source\": \"custody-confirmation\",\n    \"slipId\": \"CC-473e7f361c20\",\n    \"signedBy\": \"印务组·领件人 沈砚（虚构）\",\n    \"signedAt\": \"2026-12-12T05:39:25.351Z\",\n    \"custodyPath\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n    \"operator\": \"接班人·接办员 苏桥\"\n  },\n  \"retrieveFrom\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n  \"message\": \"该印次公开包此前已由印务组实际领件并保管，本次仅核对，不重复办理接收。\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.496Z"
+  },
+  {
+    "label": "以印务保管份为对照验包",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/verify-proof.mjs /workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public --receipt /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json --edition YUNSHAN-MATH-2026-A --json --record /workspace/acceptance/scenario/track-1-formal-to-printing/comparison/printing-held-verify.json",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"verify-proof\",\n  \"schema\": \"proof-verify-report/1\",\n  \"checkedAt\": \"2026-12-12T05:39:25.521Z\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"expectedEdition\": \"YUNSHAN-MATH-2026-A\",\n  \"package\": {\n    \"argument\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"mode\": \"release\",\n    \"root\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"publicRoot\": \"/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"privateDir\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private\"\n  },\n  \"receipt\": {\n    \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\",\n    \"sha256\": \"621c5b51cfc90ce750e7ad96d323e17a6d219c9366ff5362e540b6bcec096172\",\n    \"edition\": \"YUNSHAN-MATH-2026-A\",\n    \"deployedCount\": 6,\n    \"mapCount\": 3\n  },\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"actualPackageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"digestMatches\": true,\n  \"public\": {\n    \"verified\": true,\n    \"fileCount\": 6,\n    \"receiptCount\": 6,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extra\": [],\n    \"hygiene\": {\n      \"clean\": true,\n      \"mapFiles\": [],\n      \"debugReferences\": []\n    }\n  },\n  \"mapping\": {\n    \"integrityOk\": true,\n    \"checked\": true,\n    \"fileCount\": 3,\n    \"hashMatch\": true,\n    \"parseable\": true,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extraMaps\": [],\n    \"parseFailures\": [],\n    \"admission\": {\n      \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/mapping-admission.json\",\n      \"state\": \"pending\",\n      \"status\": null,\n      \"admittedBy\": null,\n      \"admittedAt\": null,\n      \"origin\": null,\n      \"reasons\": [\n        \"未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\"\n      ],\n      \"maps\": [\n        {\n          \"path\": \"assets/app-CX5VmhxY.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/desk-DDY6u7uB.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/modulepreload-polyfill-B5Qt9EMX.js.map\",\n          \"admitted\": false\n        }\n      ]\n    },\n    \"locatable\": false\n  },\n  \"verdict\": \"PUBLIC_VERIFIED_MAPPING_PENDING\",\n  \"publicVerified\": true,\n  \"locationAuthorized\": false,\n  \"messages\": [\n    \"公开包核对通过：全部公开产物与签发回执摘要一致，且无映射文件/私有调试引用\",\n    \"公开包核对通过；私有映射来源准入仍待补证，本结果不授权定位\",\n    \"未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\"\n  ],\n  \"recordId\": \"VR-cba563bf-19f5-433e-a348-a8bc1922bbac\",\n  \"issuedAt\": \"2026-12-12T05:39:25.521Z\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.571Z"
+  },
+  {
+    "label": "用办法一保管确认对同名副本办理",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs receive --slip /workspace/acceptance/scenario/track-1-formal-to-printing/slips/custody-printing.json --package /workspace/acceptance/scenario/shift-handover/inbox/YUNSHAN-MATH-2026-A-same-name-public --ledger /workspace/acceptance/scenario/track-1-formal-to-printing/ledger-decoy-probe",
+    "cwd": "/workspace/frontend",
+    "exitCode": 3,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"handover-proof\",\n  \"command\": \"receive\",\n  \"at\": \"2026-12-12T05:39:25.600Z\",\n  \"accepted\": false,\n  \"exitCode\": 3,\n  \"outcome\": \"PACKAGE_DIGEST_MISMATCH\",\n  \"slipKind\": \"proof-custody-confirmation\",\n  \"slipId\": \"CC-473e7f361c20\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"expectedDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"actualDigest\": \"sha256:71c30933aef1078a2ce3a62bd6a6a2480f0b2b0d87139b987c0aa1b5a58aceec\",\n  \"message\": \"出示的公开包与交接条所载原包摘要不一致：同名副本不能办理接收，也不能用于定位。\",\n  \"checks\": {\n    \"sealValid\": true,\n    \"packageDigestMatch\": false,\n    \"presentedPublicRoot\": \"/workspace/acceptance/scenario/shift-handover/inbox/YUNSHAN-MATH-2026-A-same-name-public\"\n  }\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.604Z"
+  },
+  {
+    "label": "签发办法二验证凭据",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs credential --record /workspace/acceptance/scenario/evidence/02-verify-offline-window.json --out /workspace/acceptance/scenario/track-2-credential-only-retained/slips/verification-credential.json --issued-by 离线验包班·核验员 林",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"ok\": true,\n  \"kind\": \"proof-verification-credential\",\n  \"slipId\": \"VC-9f60f32872ee\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"out\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/slips/verification-credential.json\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.721Z"
+  },
+  {
+    "label": "交付方自签保管确认（保留公开包）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs custody --edition YUNSHAN-MATH-2026-A --digest sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90 --holder deliverer --signed-by 交付方·保管人 顾云（虚构） --basis self-retained --location /workspace/acceptance/scenario/track-2-credential-only-retained/keeper-delivery/YUNSHAN-MATH-2026-A/public --out /workspace/acceptance/scenario/track-2-credential-only-retained/slips/custody-deliverer.json",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"ok\": true,\n  \"kind\": \"proof-custody-confirmation\",\n  \"slipId\": \"CC-661db50b5d39\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"holder\": \"deliverer\",\n  \"basis\": \"self-retained\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"out\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/slips/custody-deliverer.json\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.765Z"
+  },
+  {
+    "label": "接班人用验证凭据办理接收（办法二）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs receive --slip /workspace/acceptance/scenario/track-2-credential-only-retained/slips/verification-credential.json --package /workspace/acceptance/scenario/track-2-credential-only-retained/keeper-delivery/YUNSHAN-MATH-2026-A/public --ledger /workspace/acceptance/scenario/track-2-credential-only-retained/ledger --receipt /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json --operator 接班人·苏桥",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"handover-proof\",\n  \"command\": \"receive\",\n  \"at\": \"2026-12-12T05:39:25.811Z\",\n  \"slipKind\": \"proof-verification-credential\",\n  \"slipId\": \"VC-9f60f32872ee\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"operator\": \"接班人·苏桥\",\n  \"checks\": {\n    \"sealValid\": true,\n    \"packageDigestMatch\": true,\n    \"presentedPublicRoot\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/keeper-delivery/YUNSHAN-MATH-2026-A/public\",\n    \"receiptPath\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\",\n    \"receiptEditionMatch\": true,\n    \"receiptDigestMatch\": true\n  },\n  \"ledgerPath\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/ledger/ledger.json\",\n  \"accepted\": false,\n  \"exitCode\": 0,\n  \"outcome\": \"CREDENTIAL_CANNOT_EFFECT_RECEIPT\",\n  \"instrumentAccepted\": false,\n  \"receiptState\": \"NOT_RECEIVED\",\n  \"receipt\": null,\n  \"retrieveFrom\": null,\n  \"message\": \"验证凭据不是领件凭证：请由实际保管方出示原公开包，并凭保管确认办理首次印务接收。\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.816Z"
+  },
+  {
+    "label": "用交付方保管确认对同名副本办理",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs receive --slip /workspace/acceptance/scenario/track-2-credential-only-retained/slips/custody-deliverer.json --package /workspace/acceptance/scenario/shift-handover/inbox/YUNSHAN-MATH-2026-A-same-name-public --ledger /workspace/acceptance/scenario/track-2-credential-only-retained/ledger-decoy-probe",
+    "cwd": "/workspace/frontend",
+    "exitCode": 3,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"handover-proof\",\n  \"command\": \"receive\",\n  \"at\": \"2026-12-12T05:39:25.845Z\",\n  \"accepted\": false,\n  \"exitCode\": 3,\n  \"outcome\": \"PACKAGE_DIGEST_MISMATCH\",\n  \"slipKind\": \"proof-custody-confirmation\",\n  \"slipId\": \"CC-661db50b5d39\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"expectedDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"actualDigest\": \"sha256:71c30933aef1078a2ce3a62bd6a6a2480f0b2b0d87139b987c0aa1b5a58aceec\",\n  \"message\": \"出示的公开包与交接条所载原包摘要不一致：同名副本不能办理接收，也不能用于定位。\",\n  \"checks\": {\n    \"sealValid\": true,\n    \"packageDigestMatch\": false,\n    \"presentedPublicRoot\": \"/workspace/acceptance/scenario/shift-handover/inbox/YUNSHAN-MATH-2026-A-same-name-public\"\n  }\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.849Z"
+  },
+  {
+    "label": "交付方出示原包，首次移交印务并登记",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs receive --slip /workspace/acceptance/scenario/track-2-credential-only-retained/slips/custody-deliverer.json --package /workspace/acceptance/scenario/track-2-credential-only-retained/keeper-delivery/YUNSHAN-MATH-2026-A/public --ledger /workspace/acceptance/scenario/track-2-credential-only-retained/ledger --receipt /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json --custody-dir /workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody --operator 接班人·苏桥",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"handover-proof\",\n  \"command\": \"receive\",\n  \"at\": \"2026-12-12T05:39:25.900Z\",\n  \"slipKind\": \"proof-custody-confirmation\",\n  \"slipId\": \"CC-661db50b5d39\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"operator\": \"接班人·苏桥\",\n  \"checks\": {\n    \"sealValid\": true,\n    \"packageDigestMatch\": true,\n    \"presentedPublicRoot\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/keeper-delivery/YUNSHAN-MATH-2026-A/public\",\n    \"receiptPath\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\",\n    \"receiptEditionMatch\": true,\n    \"receiptDigestMatch\": true\n  },\n  \"ledgerPath\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/ledger/ledger.json\",\n  \"accepted\": true,\n  \"exitCode\": 0,\n  \"outcome\": \"RECEIPT_RECORDED\",\n  \"instrumentAccepted\": true,\n  \"receiptState\": \"RECEIVED\",\n  \"receipt\": {\n    \"status\": \"RECEIVED\",\n    \"receiptAction\": \"FIRST_HANDOVER_FROM_DELIVERER\",\n    \"recordedAt\": \"2026-12-12T05:39:25.899Z\",\n    \"source\": \"custody-confirmation-self-retained\",\n    \"slipId\": \"CC-661db50b5d39\",\n    \"signedBy\": \"交付方·保管人 顾云（虚构）\",\n    \"signedAt\": \"2026-12-12T05:39:25.748Z\",\n    \"presentedPackageRoot\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/keeper-delivery/YUNSHAN-MATH-2026-A/public\",\n    \"custodyPath\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"transferredByCopy\": true,\n    \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n    \"operator\": \"接班人·苏桥\"\n  },\n  \"retrieveFrom\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public\",\n  \"message\": \"交付方出示的原公开包摘要核对一致，已凭交付方自留保管确认首次移交印务组并登记接收；随后可按原印次完成内部定位。\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.904Z"
+  },
+  {
+    "label": "首次接收后再用保管确认办理（重复防护）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs receive --slip /workspace/acceptance/scenario/track-2-credential-only-retained/slips/custody-deliverer.json --package /workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public --ledger /workspace/acceptance/scenario/track-2-credential-only-retained/ledger",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"handover-proof\",\n  \"command\": \"receive\",\n  \"at\": \"2026-12-12T05:39:25.941Z\",\n  \"slipKind\": \"proof-custody-confirmation\",\n  \"slipId\": \"CC-661db50b5d39\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"operator\": null,\n  \"checks\": {\n    \"sealValid\": true,\n    \"packageDigestMatch\": true,\n    \"presentedPublicRoot\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public\"\n  },\n  \"ledgerPath\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/ledger/ledger.json\",\n  \"accepted\": false,\n  \"exitCode\": 0,\n  \"outcome\": \"ALREADY_RECEIVED\",\n  \"instrumentAccepted\": false,\n  \"receiptState\": \"ALREADY_RECEIVED\",\n  \"receipt\": {\n    \"status\": \"RECEIVED\",\n    \"receiptAction\": \"FIRST_HANDOVER_FROM_DELIVERER\",\n    \"recordedAt\": \"2026-12-12T05:39:25.899Z\",\n    \"source\": \"custody-confirmation-self-retained\",\n    \"slipId\": \"CC-661db50b5d39\",\n    \"signedBy\": \"交付方·保管人 顾云（虚构）\",\n    \"signedAt\": \"2026-12-12T05:39:25.748Z\",\n    \"presentedPackageRoot\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/keeper-delivery/YUNSHAN-MATH-2026-A/public\",\n    \"custodyPath\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"transferredByCopy\": true,\n    \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n    \"operator\": \"接班人·苏桥\"\n  },\n  \"retrieveFrom\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public\",\n  \"message\": \"该印次公开包此前已由印务组实际领件并保管，本次仅核对，不重复办理接收。\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.945Z"
+  },
+  {
+    "label": "首次接收后再用验证凭据办理",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs receive --slip /workspace/acceptance/scenario/track-2-credential-only-retained/slips/verification-credential.json --package /workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public --ledger /workspace/acceptance/scenario/track-2-credential-only-retained/ledger",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"handover-proof\",\n  \"command\": \"receive\",\n  \"at\": \"2026-12-12T05:39:25.976Z\",\n  \"slipKind\": \"proof-verification-credential\",\n  \"slipId\": \"VC-9f60f32872ee\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"operator\": null,\n  \"checks\": {\n    \"sealValid\": true,\n    \"packageDigestMatch\": true,\n    \"presentedPublicRoot\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public\"\n  },\n  \"ledgerPath\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/ledger/ledger.json\",\n  \"accepted\": false,\n  \"exitCode\": 0,\n  \"outcome\": \"CREDENTIAL_REJECTED_RECEIPT_ALREADY_RECORDED\",\n  \"instrumentAccepted\": false,\n  \"receiptState\": \"ALREADY_RECEIVED\",\n  \"receipt\": {\n    \"status\": \"RECEIVED\",\n    \"receiptAction\": \"FIRST_HANDOVER_FROM_DELIVERER\",\n    \"recordedAt\": \"2026-12-12T05:39:25.899Z\",\n    \"source\": \"custody-confirmation-self-retained\",\n    \"slipId\": \"CC-661db50b5d39\",\n    \"signedBy\": \"交付方·保管人 顾云（虚构）\",\n    \"signedAt\": \"2026-12-12T05:39:25.748Z\",\n    \"presentedPackageRoot\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/keeper-delivery/YUNSHAN-MATH-2026-A/public\",\n    \"custodyPath\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"transferredByCopy\": true,\n    \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n    \"operator\": \"接班人·苏桥\"\n  },\n  \"retrieveFrom\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public\",\n  \"message\": \"验证凭据只能证明验包，不能代替保管确认办理接收；台账显示印务此前已凭保管确认领件，不得重复首领。原包向保管方取回核对。\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:25.980Z"
+  },
+  {
+    "label": "首次移交的印务包对照回执验包",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/verify-proof.mjs /workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public --receipt /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json --edition YUNSHAN-MATH-2026-A --json --record /workspace/acceptance/scenario/track-2-credential-only-retained/comparison/printing-held-verify.json",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"verify-proof\",\n  \"schema\": \"proof-verify-report/1\",\n  \"checkedAt\": \"2026-12-12T05:39:26.005Z\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"expectedEdition\": \"YUNSHAN-MATH-2026-A\",\n  \"package\": {\n    \"argument\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"mode\": \"release\",\n    \"root\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"publicRoot\": \"/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public\",\n    \"privateDir\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private\"\n  },\n  \"receipt\": {\n    \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\",\n    \"sha256\": \"621c5b51cfc90ce750e7ad96d323e17a6d219c9366ff5362e540b6bcec096172\",\n    \"edition\": \"YUNSHAN-MATH-2026-A\",\n    \"deployedCount\": 6,\n    \"mapCount\": 3\n  },\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"actualPackageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"digestMatches\": true,\n  \"public\": {\n    \"verified\": true,\n    \"fileCount\": 6,\n    \"receiptCount\": 6,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extra\": [],\n    \"hygiene\": {\n      \"clean\": true,\n      \"mapFiles\": [],\n      \"debugReferences\": []\n    }\n  },\n  \"mapping\": {\n    \"integrityOk\": true,\n    \"checked\": true,\n    \"fileCount\": 3,\n    \"hashMatch\": true,\n    \"parseable\": true,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extraMaps\": [],\n    \"parseFailures\": [],\n    \"admission\": {\n      \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/mapping-admission.json\",\n      \"state\": \"pending\",\n      \"status\": null,\n      \"admittedBy\": null,\n      \"admittedAt\": null,\n      \"origin\": null,\n      \"reasons\": [\n        \"未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\"\n      ],\n      \"maps\": [\n        {\n          \"path\": \"assets/app-CX5VmhxY.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/desk-DDY6u7uB.js.map\",\n          \"admitted\": false\n        },\n        {\n          \"path\": \"assets/modulepreload-polyfill-B5Qt9EMX.js.map\",\n          \"admitted\": false\n        }\n      ]\n    },\n    \"locatable\": false\n  },\n  \"verdict\": \"PUBLIC_VERIFIED_MAPPING_PENDING\",\n  \"publicVerified\": true,\n  \"locationAuthorized\": false,\n  \"messages\": [\n    \"公开包核对通过：全部公开产物与签发回执摘要一致，且无映射文件/私有调试引用\",\n    \"公开包核对通过；私有映射来源准入仍待补证，本结果不授权定位\",\n    \"未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权\"\n  ],\n  \"recordId\": \"VR-2be44d2d-89e4-40a5-961a-9981d8cff807\",\n  \"issuedAt\": \"2026-12-12T05:39:26.005Z\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:26.054Z"
+  },
+  {
+    "label": "找回原私有映射并办理维修准入",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs admit --release /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A --source-root /workspace/frontend/dist --admitted-by 维修组·林砚（虚构） --origin 换班后从签发机 INTERNAL_DEBUG=1 构建目录 dist 找回原 hidden sourcemap，逐份 sha256 与同次签发回执一致，来源经维修核证",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"ok\": true,\n  \"kind\": \"mapping-admission/1\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"admittedMaps\": 3,\n  \"out\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/mapping-admission.json\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:26.090Z"
+  },
+  {
+    "label": "准入后复核 A 原印次（维修窗口）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/verify-proof.mjs /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A --require-mapping-admission --json --record /workspace/acceptance/scenario/evidence/04-verify-A-admitted.json",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"verify-proof\",\n  \"schema\": \"proof-verify-report/1\",\n  \"checkedAt\": \"2026-12-12T05:39:26.113Z\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"expectedEdition\": null,\n  \"package\": {\n    \"argument\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A\",\n    \"mode\": \"release\",\n    \"root\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A\",\n    \"publicRoot\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/public\",\n    \"privateDir\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private\"\n  },\n  \"receipt\": {\n    \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json\",\n    \"sha256\": \"621c5b51cfc90ce750e7ad96d323e17a6d219c9366ff5362e540b6bcec096172\",\n    \"edition\": \"YUNSHAN-MATH-2026-A\",\n    \"deployedCount\": 6,\n    \"mapCount\": 3\n  },\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"actualPackageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"digestMatches\": true,\n  \"public\": {\n    \"verified\": true,\n    \"fileCount\": 6,\n    \"receiptCount\": 6,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extra\": [],\n    \"hygiene\": {\n      \"clean\": true,\n      \"mapFiles\": [],\n      \"debugReferences\": []\n    }\n  },\n  \"mapping\": {\n    \"integrityOk\": true,\n    \"checked\": true,\n    \"fileCount\": 3,\n    \"hashMatch\": true,\n    \"parseable\": true,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extraMaps\": [],\n    \"parseFailures\": [],\n    \"admission\": {\n      \"path\": \"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/mapping-admission.json\",\n      \"state\": \"verified\",\n      \"status\": \"admitted\",\n      \"admittedBy\": \"维修组·林砚（虚构）\",\n      \"admittedAt\": \"2026-12-12T05:39:26.084Z\",\n      \"origin\": \"换班后从签发机 INTERNAL_DEBUG=1 构建目录 dist 找回原 hidden sourcemap，逐份 sha256 与同次签发回执一致，来源经维修核证\",\n      \"reasons\": [],\n      \"maps\": [\n        {\n          \"path\": \"assets/app-CX5VmhxY.js.map\",\n          \"admitted\": true\n        },\n        {\n          \"path\": \"assets/desk-DDY6u7uB.js.map\",\n          \"admitted\": true\n        },\n        {\n          \"path\": \"assets/modulepreload-polyfill-B5Qt9EMX.js.map\",\n          \"admitted\": true\n        }\n      ]\n    },\n    \"locatable\": true\n  },\n  \"verdict\": \"VERIFIED_AND_LOCATABLE\",\n  \"publicVerified\": true,\n  \"locationAuthorized\": true,\n  \"messages\": [\n    \"公开包与同次回执全部核对通过，私有映射来源准入完成，可使用指定脚本按签发回执定位\"\n  ],\n  \"recordId\": \"VR-33d783af-2ec9-4f79-8de3-60530aefcd8c\",\n  \"issuedAt\": \"2026-12-12T05:39:26.113Z\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:26.162Z"
+  },
+  {
+    "label": "离线机补入准入后复核",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/verify-proof.mjs /workspace/acceptance/scenario/machine-verify/release-A --require-mapping-admission --json --record /workspace/acceptance/scenario/evidence/05-verify-offline-admitted.json",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\n  \"tool\": \"verify-proof\",\n  \"schema\": \"proof-verify-report/1\",\n  \"checkedAt\": \"2026-12-12T05:39:26.189Z\",\n  \"edition\": \"YUNSHAN-MATH-2026-A\",\n  \"expectedEdition\": null,\n  \"package\": {\n    \"argument\": \"/workspace/acceptance/scenario/machine-verify/release-A\",\n    \"mode\": \"release\",\n    \"root\": \"/workspace/acceptance/scenario/machine-verify/release-A\",\n    \"publicRoot\": \"/workspace/acceptance/scenario/machine-verify/release-A/public\",\n    \"privateDir\": \"/workspace/acceptance/scenario/machine-verify/release-A/private\"\n  },\n  \"receipt\": {\n    \"path\": \"/workspace/acceptance/scenario/machine-verify/release-A/private/receipt.json\",\n    \"sha256\": \"621c5b51cfc90ce750e7ad96d323e17a6d219c9366ff5362e540b6bcec096172\",\n    \"edition\": \"YUNSHAN-MATH-2026-A\",\n    \"deployedCount\": 6,\n    \"mapCount\": 3\n  },\n  \"packageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"actualPackageDigest\": \"sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90\",\n  \"digestMatches\": true,\n  \"public\": {\n    \"verified\": true,\n    \"fileCount\": 6,\n    \"receiptCount\": 6,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extra\": [],\n    \"hygiene\": {\n      \"clean\": true,\n      \"mapFiles\": [],\n      \"debugReferences\": []\n    }\n  },\n  \"mapping\": {\n    \"integrityOk\": true,\n    \"checked\": true,\n    \"fileCount\": 3,\n    \"hashMatch\": true,\n    \"parseable\": true,\n    \"missing\": [],\n    \"mismatched\": [],\n    \"extraMaps\": [],\n    \"parseFailures\": [],\n    \"admission\": {\n      \"path\": \"/workspace/acceptance/scenario/machine-verify/release-A/private/mapping-admission.json\",\n      \"state\": \"verified\",\n      \"status\": \"admitted\",\n      \"admittedBy\": \"维修组·林砚（虚构）\",\n      \"admittedAt\": \"2026-12-12T05:39:26.084Z\",\n      \"origin\": \"换班后从签发机 INTERNAL_DEBUG=1 构建目录 dist 找回原 hidden sourcemap，逐份 sha256 与同次签发回执一致，来源经维修核证\",\n      \"reasons\": [],\n      \"maps\": [\n        {\n          \"path\": \"assets/app-CX5VmhxY.js.map\",\n          \"admitted\": true\n        },\n        {\n          \"path\": \"assets/desk-DDY6u7uB.js.map\",\n          \"admitted\": true\n        },\n        {\n          \"path\": \"assets/modulepreload-polyfill-B5Qt9EMX.js.map\",\n          \"admitted\": true\n        }\n      ]\n    },\n    \"locatable\": true\n  },\n  \"verdict\": \"VERIFIED_AND_LOCATABLE\",\n  \"publicVerified\": true,\n  \"locationAuthorized\": true,\n  \"messages\": [\n    \"公开包与同次回执全部核对通过，私有映射来源准入完成，可使用指定脚本按签发回执定位\"\n  ],\n  \"recordId\": \"VR-be50b34e-8010-473a-90cc-efdcb9bfc031\",\n  \"issuedAt\": \"2026-12-12T05:39:26.189Z\"\n}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:26.237Z"
+  },
+  {
+    "label": "接班人用指定脚本定位 A 原包报错坐标",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/locate-proof.mjs /workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A assets/desk-DDY6u7uB.js 1 595",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\"edition\":\"YUNSHAN-MATH-2026-A\",\"source\":\"../../desk.js\",\"line\":6,\"column\":1}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:26.265Z"
+  },
+  {
+    "label": "办法一：用印务保管份+原映射定位",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/locate-proof.mjs /workspace/acceptance/scenario/track-1-formal-to-printing/locate-root assets/desk-DDY6u7uB.js 1 595",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\"edition\":\"YUNSHAN-MATH-2026-A\",\"source\":\"../../desk.js\",\"line\":6,\"column\":1}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:26.315Z"
+  },
+  {
+    "label": "办法二：用首次移交印务份+原映射定位",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/locate-proof.mjs /workspace/acceptance/scenario/track-2-credential-only-retained/locate-root assets/desk-DDY6u7uB.js 1 595",
+    "cwd": "/workspace/frontend",
+    "exitCode": 0,
+    "signal": null,
+    "stdout": "{\"edition\":\"YUNSHAN-MATH-2026-A\",\"source\":\"../../desk.js\",\"line\":6,\"column\":1}\n",
+    "stderr": "",
+    "at": "2026-12-12T05:39:26.366Z"
+  },
+  {
+    "label": "同名副本尝试定位（必须失败）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/locate-proof.mjs /workspace/acceptance/scenario/evidence/decoy-locate-root assets/desk-DDY6u7uB.js 1 595",
+    "cwd": "/workspace/frontend",
+    "exitCode": 1,
+    "signal": null,
+    "stdout": "",
+    "stderr": "file:///workspace/frontend/scripts/locate-proof.mjs:23\nif (sha256(script) !== deployed.sha256 || sha256(map) !== mapping.sha256) throw new Error('印制产物或私有调试资料与签发回执不符')\n                                                                                ^\n\nError: 印制产物或私有调试资料与签发回执不符\n    at file:///workspace/frontend/scripts/locate-proof.mjs:23:81\n\nNode.js v22.23.4\n",
+    "at": "2026-12-12T05:39:26.416Z"
+  },
+  {
+    "label": "篡改摘要的交接条办理（必须拒绝）",
+    "command": "/usr/local/bin/node /workspace/frontend/scripts/handover-proof.mjs receive --slip /workspace/acceptance/scenario/evidence/tampered-credential.json --package /workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public --ledger /workspace/acceptance/scenario/evidence/tamper-ledger",
+    "cwd": "/workspace/frontend",
+    "exitCode": 1,
+    "signal": null,
+    "stdout": "",
+    "stderr": "交接办理失败 [SLIP_SEAL_INVALID]：交接条封印与声明内容不符，记录可能被篡改\n",
+    "at": "2026-12-12T05:39:26.444Z"
+  }
+]

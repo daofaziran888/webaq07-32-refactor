@@ -1,0 +1,80 @@
+{
+  "tool": "verify-proof",
+  "schema": "proof-verify-report/1",
+  "checkedAt": "2026-12-12T05:39:26.113Z",
+  "edition": "YUNSHAN-MATH-2026-A",
+  "expectedEdition": null,
+  "package": {
+    "argument": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A",
+    "mode": "release",
+    "root": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A",
+    "publicRoot": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/public",
+    "privateDir": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private"
+  },
+  "receipt": {
+    "path": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json",
+    "sha256": "621c5b51cfc90ce750e7ad96d323e17a6d219c9366ff5362e540b6bcec096172",
+    "edition": "YUNSHAN-MATH-2026-A",
+    "deployedCount": 6,
+    "mapCount": 3
+  },
+  "packageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+  "actualPackageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+  "digestMatches": true,
+  "public": {
+    "verified": true,
+    "fileCount": 6,
+    "receiptCount": 6,
+    "missing": [],
+    "mismatched": [],
+    "extra": [],
+    "hygiene": {
+      "clean": true,
+      "mapFiles": [],
+      "debugReferences": []
+    }
+  },
+  "mapping": {
+    "integrityOk": true,
+    "checked": true,
+    "fileCount": 3,
+    "hashMatch": true,
+    "parseable": true,
+    "missing": [],
+    "mismatched": [],
+    "extraMaps": [],
+    "parseFailures": [],
+    "admission": {
+      "path": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/mapping-admission.json",
+      "state": "verified",
+      "status": "admitted",
+      "admittedBy": "维修组·林砚（虚构）",
+      "admittedAt": "2026-12-12T05:39:26.084Z",
+      "origin": "换班后从签发机 INTERNAL_DEBUG=1 构建目录 dist 找回原 hidden sourcemap，逐份 sha256 与同次签发回执一致，来源经维修核证",
+      "reasons": [],
+      "maps": [
+        {
+          "path": "assets/app-CX5VmhxY.js.map",
+          "admitted": true
+        },
+        {
+          "path": "assets/desk-DDY6u7uB.js.map",
+          "admitted": true
+        },
+        {
+          "path": "assets/modulepreload-polyfill-B5Qt9EMX.js.map",
+          "admitted": true
+        }
+      ]
+    },
+    "locatable": true
+  },
+  "verdict": "VERIFIED_AND_LOCATABLE",
+  "publicVerified": true,
+  "locationAuthorized": true,
+  "messages": [
+    "公开包与同次回执全部核对通过，私有映射来源准入完成，可使用指定脚本按签发回执定位"
+  ],
+  "recordId": "VR-33d783af-2ec9-4f79-8de3-60530aefcd8c",
+  "issuedAt": "2026-12-12T05:39:26.113Z"
+}

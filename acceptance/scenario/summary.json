@@ -1,0 +1,273 @@
+{
+  "school": "云杉中学（虚构）",
+  "startedAt": "2026-12-12T05:39:19.988Z",
+  "finishedAt": "2026-12-12T05:39:26.446Z",
+  "editionOriginal": "YUNSHAN-MATH-2026-A",
+  "editionLatest": "YUNSHAN-MATH-2026-B",
+  "packageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+  "errorCoordinate": {
+    "file": "assets/desk-DDY6u7uB.js",
+    "line": 1,
+    "column": 595,
+    "source": "../../desk.js",
+    "sourceLine": 6,
+    "sourceColumn": 1
+  },
+  "total": 42,
+  "passed": 42,
+  "failed": 0,
+  "checks": [
+    {
+      "id": "A1",
+      "name": "INTERNAL_DEBUG=1 npm run build 成功并产出 .map",
+      "ok": true,
+      "detail": "exit=0 maps=app-CX5VmhxY.js.map"
+    },
+    {
+      "id": "A2",
+      "name": "印次 A 签发成功，回执与 public/private 布局生成",
+      "ok": true,
+      "detail": "{\"edition\":\"YUNSHAN-MATH-2026-A\",\"publicFiles\":6,\"privateMaps\":3,\"publicDirectory\":\"/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/public\"}"
+    },
+    {
+      "id": "A2b",
+      "name": "公开包摘要可由磁盘清单稳定计算",
+      "ok": true,
+      "detail": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90"
+    },
+    {
+      "id": "A3-pre",
+      "name": "可构造与 A 不同的最新公共网页",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A3",
+      "name": "最新印次 B 已签发，且其公共网页摘要与 A 不同",
+      "ok": true,
+      "detail": "A index=787d5b337cf5 B index=e12a90ab6f80"
+    },
+    {
+      "id": "A4-pre",
+      "name": "回执中存在 desk 公开脚本",
+      "ok": true,
+      "detail": "assets/desk-DDY6u7uB.js"
+    },
+    {
+      "id": "A4-pre",
+      "name": "可从原映射找到报错坐标 -> desk.js:6:1",
+      "ok": true,
+      "detail": "{\"file\":\"assets/desk-DDY6u7uB.js\",\"line\":1,\"column\":595,\"source\":\"../../desk.js\",\"sourceLine\":6,\"sourceColumn\":1}"
+    },
+    {
+      "id": "B1",
+      "name": "签发机验包窗口：公开包通过（退出 0，PENDING）",
+      "ok": true,
+      "detail": "PUBLIC_VERIFIED_MAPPING_PENDING"
+    },
+    {
+      "id": "B1b",
+      "name": "两个窗口引用同一有效摘要 D",
+      "ok": true,
+      "detail": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90"
+    },
+    {
+      "id": "B2",
+      "name": "离线验包窗口：原公开包通过签发回执核对（退出 0）",
+      "ok": true,
+      "detail": "PUBLIC_VERIFIED_MAPPING_PENDING"
+    },
+    {
+      "id": "B3",
+      "name": "两个窗口的人类可读报告都显示“公开包核对通过”且明示不得凭待查映射定位",
+      "ok": true,
+      "detail": "两份报告均含通过与准入警示"
+    },
+    {
+      "id": "B4",
+      "name": "公开包通过不能代替维修侧准入：--require-mapping-admission 退出码 3",
+      "ok": true,
+      "detail": "exit=3"
+    },
+    {
+      "id": "B5",
+      "name": "存在更新印次 B 时，locate-proof 仍按 A 回执定位到原源文件 desk.js:6:1",
+      "ok": true,
+      "detail": "{\"edition\":\"YUNSHAN-MATH-2026-A\",\"source\":\"../../desk.js\",\"line\":6,\"column\":1}"
+    },
+    {
+      "id": "B5b",
+      "name": "对 B 目录定位则按 B 自己的回执返回印次 B（定位严格跟随回执目录）",
+      "ok": true,
+      "detail": "{\"edition\":\"YUNSHAN-MATH-2026-B\",\"source\":\"../../desk.js\",\"line\":6,\"column\":1}"
+    },
+    {
+      "id": "C1",
+      "name": "同名副本构造完成：仍无 .map，入口页面存在，改动仅落在一个脚本",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C2",
+      "name": "同名副本验包被拒：退出 2，判定 PUBLIC_MISMATCH，改动脚本摘要不符",
+      "ok": true,
+      "detail": "assets/desk-DDY6u7uB.js:bce0f25791≠2a4666bd5c"
+    },
+    {
+      "id": "C3",
+      "name": "同名副本公开卫生本身合格（无映射文件、无私有调试引用）——问题只在摘要",
+      "ok": true,
+      "detail": "{\"clean\":true,\"mapFiles\":[],\"debugReferences\":[]}"
+    },
+    {
+      "id": "D1",
+      "name": "印务组实际领到并保管的公开包与原包同一有效摘要",
+      "ok": true,
+      "detail": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90"
+    },
+    {
+      "id": "D2",
+      "name": "验证凭据签发且封印有效，绑定 D，且如实标注不可定位",
+      "ok": true,
+      "detail": "VC-3dc6f1a6a7eb"
+    },
+    {
+      "id": "D3",
+      "name": "印务保管确认签发且封印有效：holder=printing/basis=formal-handover，引用同一 D",
+      "ok": true,
+      "detail": "CC-473e7f361c20"
+    },
+    {
+      "id": "D4",
+      "name": "保管确认办理结果：印务换班前早已领件（ALREADY_RECEIVED，补登唯一接收记录）",
+      "ok": true,
+      "detail": "ALREADY_RECEIVED"
+    },
+    {
+      "id": "D5",
+      "name": "验证凭据不能代替保管确认办理接收；台账同时报出印务早已领件与取回位置",
+      "ok": true,
+      "detail": "CREDENTIAL_REJECTED_RECEIPT_ALREADY_RECORDED"
+    },
+    {
+      "id": "D6",
+      "name": "印务已领件后重复办理一律 ALREADY_RECEIVED，接收记录仍只有一条、无重复首领",
+      "ok": true,
+      "detail": "events=4"
+    },
+    {
+      "id": "D7",
+      "name": "印务保管份与原签发回执核对一致（维修据此只办补证，不重办接收）",
+      "ok": true,
+      "detail": "PUBLIC_VERIFIED_MAPPING_PENDING"
+    },
+    {
+      "id": "D8",
+      "name": "同名副本不能凭同一摘要的交接条完成领取：PACKAGE_DIGEST_MISMATCH（退出 3）",
+      "ok": true,
+      "detail": "PACKAGE_DIGEST_MISMATCH"
+    },
+    {
+      "id": "E1",
+      "name": "交付方自留原公开包，摘要与 D 一致（原包可向交付方取回）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E2",
+      "name": "办法二验证凭据独立签发（与办法一 slipId 不同），同引 D",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E3",
+      "name": "交付方保管确认签发且封印有效：holder=deliverer/self-retained，同引 D",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E4",
+      "name": "仅持验证凭据不能办理接收：NOT_RECEIVED，台账未生成接收记录，包仍在交付方",
+      "ok": true,
+      "detail": "CREDENTIAL_CANNOT_EFFECT_RECEIPT"
+    },
+    {
+      "id": "E5",
+      "name": "换班同名副本同样被摘要核对拦下，不能算交付方保管的原包",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E6",
+      "name": "凭交付方保管确认完成首次印务接收：RECEIPT_RECORDED，包复制到印务保管目录且摘要不变",
+      "ok": true,
+      "detail": "RECEIPT_RECORDED"
+    },
+    {
+      "id": "E7",
+      "name": "办法二闭环：重复保管确认=ALREADY_RECEIVED；凭据被拒并指向印务新保管位；接收仅一次",
+      "ok": true,
+      "detail": "receipts=FIRST_HANDOVER_FROM_DELIVERER"
+    },
+    {
+      "id": "E8",
+      "name": "办法二实际交给印务的公开脚本与回执一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E9",
+      "name": "同一摘要下两类交接条各自独立、不可互代（凭据无接收效力，保管确认才有保管/接收语义）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F1",
+      "name": "原私有映射找回并核过：准入记录签发、封印有效、覆盖 3 份映射且与 dist 原物一致",
+      "ok": true,
+      "detail": "maps=3"
+    },
+    {
+      "id": "F2",
+      "name": "A 原印次验包判定 VERIFIED_AND_LOCATABLE，准入闸门通过",
+      "ok": true,
+      "detail": "VERIFIED_AND_LOCATABLE"
+    },
+    {
+      "id": "F3",
+      "name": "离线验包窗口补证后同样 VERIFIED_AND_LOCATABLE",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F4",
+      "name": "维修真正拿到原包坐标定位结果：desk.js:6:1（经签发回执核对脚本与映射）",
+      "ok": true,
+      "detail": "{\"edition\":\"YUNSHAN-MATH-2026-A\",\"source\":\"../../desk.js\",\"line\":6,\"column\":1}"
+    },
+    {
+      "id": "F5",
+      "name": "办法一（印务已领）：以印务实际保管脚本对照后定位成功，只办维修补证未重办接收",
+      "ok": true,
+      "detail": "{\"edition\":\"YUNSHAN-MATH-2026-A\",\"source\":\"../../desk.js\",\"line\":6,\"column\":1}"
+    },
+    {
+      "id": "F6",
+      "name": "办法二（凭据+交付方自留）：首次移交的实际公开脚本与原映射完成内部定位",
+      "ok": true,
+      "detail": "{\"edition\":\"YUNSHAN-MATH-2026-A\",\"source\":\"../../desk.js\",\"line\":6,\"column\":1}"
+    },
+    {
+      "id": "F7",
+      "name": "同名副本不能完成定位：locate 报“与签发回执不符”（不能用副本顶替原包）",
+      "ok": true,
+      "detail": "Error: 印制产物或私有调试资料与签发回执不符"
+    },
+    {
+      "id": "F8",
+      "name": "交接条封印/内容篡改被拒绝（SLIP_SEAL_INVALID，退出 1）",
+      "ok": true,
+      "detail": "交接办理失败 [SLIP_SEAL_INVALID]：交接条封印与声明内容不符，记录可能被篡改"
+    }
+  ]
+}

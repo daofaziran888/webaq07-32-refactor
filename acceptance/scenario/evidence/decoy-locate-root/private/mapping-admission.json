@@ -1,0 +1,31 @@
+{
+  "kind": "mapping-admission/1",
+  "schema": "mapping-admission/1",
+  "edition": "YUNSHAN-MATH-2026-A",
+  "status": "admitted",
+  "admittedBy": "维修组·林砚（虚构）",
+  "admittedAt": "2026-12-12T05:39:26.084Z",
+  "origin": "换班后从签发机 INTERNAL_DEBUG=1 构建目录 dist 找回原 hidden sourcemap，逐份 sha256 与同次签发回执一致，来源经维修核证",
+  "maps": [
+    {
+      "path": "assets/app-CX5VmhxY.js.map",
+      "bytes": 924828,
+      "sha256": "c151184b742b739b656d92e92747f2ca716ade941e942712ea01299c33d04c04",
+      "sourceRoot": "/workspace/frontend/dist"
+    },
+    {
+      "path": "assets/desk-DDY6u7uB.js.map",
+      "bytes": 1941,
+      "sha256": "eb0022563de186a5d26e26edc4acc62ac9d02bba4ac3d5f228dbfb84c9158693",
+      "sourceRoot": "/workspace/frontend/dist"
+    },
+    {
+      "path": "assets/modulepreload-polyfill-B5Qt9EMX.js.map",
+      "bytes": 115,
+      "sha256": "c9c3b703479907e6c487d5835bbbc82c9f623643700dfcc648ec158790947c76",
+      "sourceRoot": "/workspace/frontend/dist"
+    }
+  ],
+  "note": "本准入是维修侧来源规则；公开包验包通过不能替代本记录。",
+  "seal": "9576cb5daa3cf5158dc1747a3807d212b6ca1c94a736e3ae98756d471b68e97e"
+}

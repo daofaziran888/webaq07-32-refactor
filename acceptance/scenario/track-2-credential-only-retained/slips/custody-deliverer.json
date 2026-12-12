@@ -1,0 +1,16 @@
+{
+  "kind": "proof-custody-confirmation",
+  "schema": "handover-slip/1",
+  "slipId": "CC-661db50b5d39",
+  "edition": "YUNSHAN-MATH-2026-A",
+  "packageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+  "holder": "deliverer",
+  "basis": "self-retained",
+  "custodyLocation": "/workspace/acceptance/scenario/track-2-credential-only-retained/keeper-delivery/YUNSHAN-MATH-2026-A/public",
+  "signedBy": "交付方·保管人 顾云（虚构）",
+  "signedAt": "2026-12-12T05:39:25.748Z",
+  "role": "custody-confirmation",
+  "statement": "交付方确认该印次公开包在办理实际接收前由交付方自行保管，尚未交给印务组；本确认不构成印务领件。",
+  "note": null,
+  "seal": "21bd2eb4790377443c02816c37f92c844052e7802bd21af3c6c6748c2442e984"
+}

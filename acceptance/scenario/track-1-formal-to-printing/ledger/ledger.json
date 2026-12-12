@@ -1,0 +1,56 @@
+{
+  "schema": "proof-handover-ledger/1",
+  "edition": "YUNSHAN-MATH-2026-A",
+  "packageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+  "createdAt": "2026-12-12T05:39:25.388Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-12T05:39:25.388Z",
+      "type": "PRINTING_RECEIPT_CONFIRMED",
+      "slipId": "CC-473e7f361c20",
+      "signedBy": "印务组·领件人 沈砚（虚构）",
+      "custodyPath": "/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public",
+      "operator": "接班人·接办员 苏桥"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-12T05:39:25.424Z",
+      "type": "RECEIVE_ATTEMPT",
+      "slipKind": "proof-verification-credential",
+      "slipId": "VC-3dc6f1a6a7eb",
+      "operator": "接班人·苏桥",
+      "outcome": "CREDENTIAL_PRESENTED_BUT_RECEIPT_ALREADY_RECORDED"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-12T05:39:25.458Z",
+      "type": "RECEIVE_ATTEMPT",
+      "slipKind": "proof-custody-confirmation",
+      "slipId": "CC-473e7f361c20",
+      "operator": null,
+      "outcome": "ALREADY_RECEIVED"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-12T05:39:25.490Z",
+      "type": "RECEIVE_ATTEMPT",
+      "slipKind": "proof-custody-confirmation",
+      "slipId": "CC-473e7f361c20",
+      "operator": null,
+      "outcome": "ALREADY_RECEIVED"
+    }
+  ],
+  "receipt": {
+    "status": "RECEIVED",
+    "receiptAction": "CONFIRMED_PRIOR_FORMAL_HANDOVER",
+    "recordedAt": "2026-12-12T05:39:25.388Z",
+    "source": "custody-confirmation",
+    "slipId": "CC-473e7f361c20",
+    "signedBy": "印务组·领件人 沈砚（虚构）",
+    "signedAt": "2026-12-12T05:39:25.351Z",
+    "custodyPath": "/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public",
+    "packageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+    "operator": "接班人·接办员 苏桥"
+  }
+}

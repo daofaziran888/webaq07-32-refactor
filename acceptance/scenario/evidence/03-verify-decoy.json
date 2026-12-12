@@ -1,0 +1,91 @@
+{
+  "tool": "verify-proof",
+  "schema": "proof-verify-report/1",
+  "checkedAt": "2026-12-12T05:39:25.181Z",
+  "edition": "YUNSHAN-MATH-2026-A",
+  "expectedEdition": "YUNSHAN-MATH-2026-A",
+  "package": {
+    "argument": "/workspace/acceptance/scenario/shift-handover/inbox/YUNSHAN-MATH-2026-A-same-name-public",
+    "mode": "release",
+    "root": "/workspace/acceptance/scenario/shift-handover/inbox/YUNSHAN-MATH-2026-A-same-name-public",
+    "publicRoot": "/workspace/acceptance/scenario/shift-handover/inbox/YUNSHAN-MATH-2026-A-same-name-public",
+    "privateDir": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private"
+  },
+  "receipt": {
+    "path": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json",
+    "sha256": "621c5b51cfc90ce750e7ad96d323e17a6d219c9366ff5362e540b6bcec096172",
+    "edition": "YUNSHAN-MATH-2026-A",
+    "deployedCount": 6,
+    "mapCount": 3
+  },
+  "packageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+  "actualPackageDigest": "sha256:71c30933aef1078a2ce3a62bd6a6a2480f0b2b0d87139b987c0aa1b5a58aceec",
+  "digestMatches": false,
+  "public": {
+    "verified": false,
+    "fileCount": 6,
+    "receiptCount": 6,
+    "missing": [],
+    "mismatched": [
+      {
+        "path": "assets/desk-DDY6u7uB.js",
+        "label": "public",
+        "expectedSha256": "bce0f257919f4335674b10094a0b98fff7d0ee91684e3e837082fa251655643f",
+        "actualSha256": "2a4666bd5c6a59cfd82637292c8b99f446f8f004778b7d0bb72ac858706aef78",
+        "expectedBytes": 731,
+        "actualBytes": 793
+      }
+    ],
+    "extra": [],
+    "hygiene": {
+      "clean": true,
+      "mapFiles": [],
+      "debugReferences": []
+    }
+  },
+  "mapping": {
+    "integrityOk": true,
+    "checked": true,
+    "fileCount": 3,
+    "hashMatch": true,
+    "parseable": true,
+    "missing": [],
+    "mismatched": [],
+    "extraMaps": [],
+    "parseFailures": [],
+    "admission": {
+      "path": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/mapping-admission.json",
+      "state": "pending",
+      "status": null,
+      "admittedBy": null,
+      "admittedAt": null,
+      "origin": null,
+      "reasons": [
+        "未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权"
+      ],
+      "maps": [
+        {
+          "path": "assets/app-CX5VmhxY.js.map",
+          "admitted": false
+        },
+        {
+          "path": "assets/desk-DDY6u7uB.js.map",
+          "admitted": false
+        },
+        {
+          "path": "assets/modulepreload-polyfill-B5Qt9EMX.js.map",
+          "admitted": false
+        }
+      ]
+    },
+    "locatable": false
+  },
+  "verdict": "PUBLIC_MISMATCH",
+  "publicVerified": false,
+  "locationAuthorized": false,
+  "messages": [
+    "公开产物摘要不符：assets/desk-DDY6u7uB.js（回执 bce0f257919f… / 实际 2a4666bd5c6a…）"
+  ],
+  "recordId": "VR-925aba2b-eb51-47f3-961c-277d7dfac39c",
+  "issuedAt": "2026-12-12T05:39:25.181Z"
+}

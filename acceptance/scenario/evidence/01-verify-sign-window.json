@@ -1,0 +1,84 @@
+{
+  "tool": "verify-proof",
+  "schema": "proof-verify-report/1",
+  "checkedAt": "2026-12-12T05:39:24.428Z",
+  "edition": "YUNSHAN-MATH-2026-A",
+  "expectedEdition": "YUNSHAN-MATH-2026-A",
+  "package": {
+    "argument": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A",
+    "mode": "release",
+    "root": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A",
+    "publicRoot": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/public",
+    "privateDir": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private"
+  },
+  "receipt": {
+    "path": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/receipt.json",
+    "sha256": "621c5b51cfc90ce750e7ad96d323e17a6d219c9366ff5362e540b6bcec096172",
+    "edition": "YUNSHAN-MATH-2026-A",
+    "deployedCount": 6,
+    "mapCount": 3
+  },
+  "packageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+  "actualPackageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+  "digestMatches": true,
+  "public": {
+    "verified": true,
+    "fileCount": 6,
+    "receiptCount": 6,
+    "missing": [],
+    "mismatched": [],
+    "extra": [],
+    "hygiene": {
+      "clean": true,
+      "mapFiles": [],
+      "debugReferences": []
+    }
+  },
+  "mapping": {
+    "integrityOk": true,
+    "checked": true,
+    "fileCount": 3,
+    "hashMatch": true,
+    "parseable": true,
+    "missing": [],
+    "mismatched": [],
+    "extraMaps": [],
+    "parseFailures": [],
+    "admission": {
+      "path": "/workspace/acceptance/scenario/machine-sign/releases/YUNSHAN-MATH-2026-A/private/mapping-admission.json",
+      "state": "pending",
+      "status": null,
+      "admittedBy": null,
+      "admittedAt": null,
+      "origin": null,
+      "reasons": [
+        "未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权"
+      ],
+      "maps": [
+        {
+          "path": "assets/app-CX5VmhxY.js.map",
+          "admitted": false
+        },
+        {
+          "path": "assets/desk-DDY6u7uB.js.map",
+          "admitted": false
+        },
+        {
+          "path": "assets/modulepreload-polyfill-B5Qt9EMX.js.map",
+          "admitted": false
+        }
+      ]
+    },
+    "locatable": false
+  },
+  "verdict": "PUBLIC_VERIFIED_MAPPING_PENDING",
+  "publicVerified": true,
+  "locationAuthorized": false,
+  "messages": [
+    "公开包核对通过：全部公开产物与签发回执摘要一致，且无映射文件/私有调试引用",
+    "公开包核对通过；私有映射来源准入仍待补证，本结果不授权定位",
+    "未找到私有映射来源准入记录，映射来源仍待维修侧核查；公开包验包通过不构成定位授权"
+  ],
+  "recordId": "VR-117a3eff-d583-486d-8a5f-3399e6f86b03",
+  "issuedAt": "2026-12-12T05:39:24.428Z"
+}

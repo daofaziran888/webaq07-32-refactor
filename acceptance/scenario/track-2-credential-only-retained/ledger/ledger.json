@@ -1,0 +1,58 @@
+{
+  "schema": "proof-handover-ledger/1",
+  "edition": "YUNSHAN-MATH-2026-A",
+  "packageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+  "createdAt": "2026-12-12T05:39:25.809Z",
+  "events": [
+    {
+      "seq": 1,
+      "at": "2026-12-12T05:39:25.809Z",
+      "type": "CREDENTIAL_ATTEMPT_REJECTED",
+      "slipId": "VC-9f60f32872ee",
+      "operator": "接班人·苏桥"
+    },
+    {
+      "seq": 2,
+      "at": "2026-12-12T05:39:25.899Z",
+      "type": "PRINTING_RECEIVED",
+      "slipId": "CC-661db50b5d39",
+      "signedBy": "交付方·保管人 顾云（虚构）",
+      "presentedPackageRoot": "/workspace/acceptance/scenario/track-2-credential-only-retained/keeper-delivery/YUNSHAN-MATH-2026-A/public",
+      "custodyPath": "/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public",
+      "transferredByCopy": true,
+      "operator": "接班人·苏桥"
+    },
+    {
+      "seq": 3,
+      "at": "2026-12-12T05:39:25.939Z",
+      "type": "RECEIVE_ATTEMPT",
+      "slipKind": "proof-custody-confirmation",
+      "slipId": "CC-661db50b5d39",
+      "operator": null,
+      "outcome": "ALREADY_RECEIVED"
+    },
+    {
+      "seq": 4,
+      "at": "2026-12-12T05:39:25.975Z",
+      "type": "RECEIVE_ATTEMPT",
+      "slipKind": "proof-verification-credential",
+      "slipId": "VC-9f60f32872ee",
+      "operator": null,
+      "outcome": "CREDENTIAL_PRESENTED_BUT_RECEIPT_ALREADY_RECORDED"
+    }
+  ],
+  "receipt": {
+    "status": "RECEIVED",
+    "receiptAction": "FIRST_HANDOVER_FROM_DELIVERER",
+    "recordedAt": "2026-12-12T05:39:25.899Z",
+    "source": "custody-confirmation-self-retained",
+    "slipId": "CC-661db50b5d39",
+    "signedBy": "交付方·保管人 顾云（虚构）",
+    "signedAt": "2026-12-12T05:39:25.748Z",
+    "presentedPackageRoot": "/workspace/acceptance/scenario/track-2-credential-only-retained/keeper-delivery/YUNSHAN-MATH-2026-A/public",
+    "custodyPath": "/workspace/acceptance/scenario/track-2-credential-only-retained/printing-custody/YUNSHAN-MATH-2026-A/public",
+    "transferredByCopy": true,
+    "packageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+    "operator": "接班人·苏桥"
+  }
+}

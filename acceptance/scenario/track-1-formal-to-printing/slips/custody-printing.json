@@ -1,0 +1,16 @@
+{
+  "kind": "proof-custody-confirmation",
+  "schema": "handover-slip/1",
+  "slipId": "CC-473e7f361c20",
+  "edition": "YUNSHAN-MATH-2026-A",
+  "packageDigest": "sha256:b152e82ed0e3c62f10f1b9fbee3b7fec48bbbabceb1b05957ce627ab18d38e90",
+  "holder": "printing",
+  "basis": "formal-handover",
+  "custodyLocation": "/workspace/acceptance/scenario/track-1-formal-to-printing/printing-custody/YUNSHAN-MATH-2026-A/public",
+  "signedBy": "印务组·领件人 沈砚（虚构）",
+  "signedAt": "2026-12-12T05:39:25.351Z",
+  "role": "custody-confirmation",
+  "statement": "印务组确认已凭正式移交实际领到该印次公开包，并按本确认所载摘要保管；后续以本份实物为核对对照。",
+  "note": null,
+  "seal": "e3fd0482eb94f7d07c3b2b6b4b67e92a235917df164ed6361d5a45cd6afb5aea"
+}
